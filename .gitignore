@@ -1,0 +1,6 @@
+smartfood
+*.o
+gui
+sales.txt
+waiter_sales.txt
+.DS_Store
